@@ -4,6 +4,14 @@
 
 ## GEN AI Projects ##
 
+### [Arabic-English Translation Transformer](https://github.com/Veto2922/transformer-arabic-english-translation/tree/main)
+Engineered and implemented a 72M-parameter Transformer model from scratch in PyTorch for Arabic-to-English machine translation. This end-to-end project involved designing a custom data pipeline with specialized preprocessing for Arabic's morphological complexity, building all core architectural components (e.g., multi-head attention, positional encodings), and integrating modern training optimizations.
+
+#### Achievements:
+* Architectural Implementation and Modernization: Successfully built a complete Transformer architecture by manually implementing all foundational components in PyTorch, including embeddings, attention mechanisms, and the encoder-decoder stack. Enhanced the vanilla architecture with modern techniques such as learned positional embeddings, pre-layer normalization, label smoothing, and mixed-precision (FP16) training to improve stability and accelerate convergence.
+* End-to-End MLOps Pipeline: Developed a comprehensive workflow from data ingestion to deployment, including creating a custom data loader, training custom SentencePiece tokenizers, and validating the model with greedy and beam search decoding (achieving a BLEU score of 0.237 after three epochs).
+
+
 ### [AI-Powered Meeting Minutes Generator from YouTube or Audio/Video Files](https://github.com/Veto2922/Meeting-Minutes-Generator)
 
 * Generate professional meeting minutes from YouTube videos or local audio/video files.
@@ -24,7 +32,7 @@
 ### [Sales Chatbot](https://github.com/Veto2922/Sales-chatbot)
 * This project implements a simple sales chatbot using the Google Gemini API and Gradio for the user interface.
 
-## End to End Projects ##
+## Data Science Projects ##
 
 ### [Web Application Firewall based on ML and NLP](https://github.com/Veto2922/Web-Application-Firewall-based-on-ML-and-NLP)
 * The Web Application Firewall (WAF) project is aimed at developing a robust and comprehensive solution to safeguard web applications against a wide range of security threats. The project incorporates machine learning techniques for threat detection, real-time monitoring, and response mechanisms to protect web applications from common attacks such as Cross-Site Scripting (XSS), SQL Injection (SQLI), Command Injection (CMDI), and Path Traversal (PATHT).
