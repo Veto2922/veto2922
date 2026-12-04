@@ -1,6 +1,4 @@
-### Hi there 👋
-
-# Data Science Portfolio
+# AI Engineer Portfolio
 
 ## GEN AI Projects
 
@@ -32,9 +30,6 @@ A modular, production-ready Retrieval-Augmented Generation backend built with **
 
 #### [Chat with PDFs containing images and tables](https://github.com/Veto2922/chat-with-pdf-containing-images-and-tables)
 * Question answering over PDF documents that include images and tables, not just plain text.
-
-#### [Mini RAG System](https://github.com/Veto2922/RAG-system)
-* A mini Retrieval-Augmented Generation (RAG) system built as a hands-on introduction to the RAG pipeline.
 
 ---
 
